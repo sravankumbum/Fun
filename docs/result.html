@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FLAMES Result</title>
+    <link rel="stylesheet" href="static/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="result">
+        <h2>Result Animation</h2>
+        <div class="cut-animation" id="cut-animation">
+          <p class="animation-title">Cutting common letters...</p>
+          <div class="name-row">
+            <span class="name-label">Name 1</span>
+            <div class="letters" id="letters-one"></div>
+          </div>
+          <div class="name-row">
+            <span class="name-label">Name 2</span>
+            <div class="letters" id="letters-two"></div>
+          </div>
+        </div>
+
+        <div class="flames-animation" id="flames-animation">
+          <p class="flames-title">Eliminating FLAMES letters...</p>
+          <div class="flames-letters" id="flames-letters"></div>
+        </div>
+
+        <a class="back-link" href="index.html">BACK</a>
+      </section>
+    </main>
+
+    <div class="overlay hidden-result" id="result-overlay" role="dialog" aria-modal="true" aria-labelledby="overlay-title">
+      <div class="overlay-card">
+        <button type="button" class="overlay-cross" id="overlay-cross" aria-label="Close overlay">&times;</button>
+        <div class="overlay-emoji" id="overlay-emoji">✨</div>
+        <h3 id="overlay-title">FLAMES Result</h3>
+        <p id="overlay-names"></p>
+        <p class="overlay-result" id="overlay-result"></p>
+      </div>
+    </div>
+
+    <script src="static/app.js"></script>
+  </body>
+</html>
